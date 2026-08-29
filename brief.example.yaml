@@ -1,0 +1,40 @@
+# Phase 0: the shared brief and rubric.
+# Copy this to brief.yaml and fill it in for the idea you're running through the council.
+# Every model sees exactly this text, unmodified, so keep it precise. This is the
+# single highest-leverage file in the whole system: a vague brief or a missing
+# rubric item means "consensus" downstream just tracks who wrote the most
+# persuasive prose, not who had the strongest plan.
+
+idea_summary: >
+  One or two paragraphs describing the product idea as you'd pitch it to a
+  smart stranger. Include the problem, the proposed solution, and who you
+  think the customer is.
+
+context: >
+  Anything a researcher needs to not waste time on wrong assumptions:
+  your constraints (budget, team size, timeline), what you've already
+  tried, what's off the table, and any resources you already have
+  (an audience, a partner, a piece of tech).
+
+# The rubric is what "agreement" gets measured against in later phases.
+# Keep names short and stable - they get reused verbatim as JSON keys.
+rubric:
+  - name: market_size
+    description: How large and reachable is the addressable market?
+  - name: feasibility
+    description: Can this actually be built and delivered with the stated constraints?
+  - name: differentiation
+    description: Why would a customer pick this over existing alternatives?
+  - name: time_to_first_revenue
+    description: How quickly could this generate real revenue or validated demand?
+  - name: biggest_risk
+    description: How severe is the single largest risk to this working at all?
+
+# What each researcher should actually produce in Phase 1.
+deliverable_instructions: >
+  Produce a research-backed plan of action, not just an opinion. Use web
+  search to check the current competitive landscape and market data rather
+  than relying on training knowledge alone. Structure your response with
+  these headers exactly: "## Executive Summary", "## Market & Competitive
+  Landscape", "## Recommended Plan", "## Key Risks", "## Assumptions &
+  Confidence", "## Sources".

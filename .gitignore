@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# run artifacts
+council_runs/
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# os
+.DS_Store
