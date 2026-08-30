@@ -22,11 +22,6 @@ Two specific patterns are borrowed from it directly:
   reviewer sees "Plan A" / "Plan B", never which model wrote it, and can't
   favor or penalize a plan by provider reputation.
 
-Both are reimplemented here rather than copied — `karpathy/llm-council` ships
-with no LICENSE file (verified: the repo has no license set), just an
-"inspiration" note in its own README, so the patterns are treated as ideas to
-learn from, not as source to vendor in.
-
 ### How this one differs
 
 `llm-council` answers hard questions. This one is narrower and opinionated
